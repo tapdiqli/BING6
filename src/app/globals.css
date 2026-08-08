@@ -1,0 +1,186 @@
+@import "tailwindcss";
+
+:root {
+  --bg-deep: #0f1115;
+  --bg-mid: #181b21;
+  --bg-card: rgba(32, 36, 44, 0.88);
+  --bg-card-solid: #20242c;
+  --accent: #c4c9d4;
+  --accent-soft: #e4e7ec;
+  --accent-muted: #8b929e;
+  --silver: #d0d4dc;
+  --emerald: #a8b0bd;
+  --emerald-glow: rgba(196, 201, 212, 0.4);
+  --cherry: #5c6572;
+  --cherry-bright: #8b929e;
+  --text: #f3f4f6;
+  --text-muted: #9aa1ad;
+  --border: rgba(196, 201, 212, 0.28);
+  --cta: #6b7280;
+  --cta-text: #f9fafb;
+}
+
+@theme inline {
+  --color-background: var(--bg-deep);
+  --color-foreground: var(--text);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-muted: var(--accent-muted);
+  --color-silver: var(--silver);
+  --color-emerald: var(--emerald);
+  --color-cherry: var(--cherry);
+  --color-card: var(--bg-card-solid);
+  --color-muted: var(--text-muted);
+  --color-cta: var(--cta);
+  --color-cta-text: var(--cta-text);
+  --font-sans: var(--font-manrope);
+  --font-display: var(--font-cinzel);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  width: 100%;
+  overflow-x: clip;
+}
+
+body {
+  background: var(--bg-deep);
+  color: var(--text);
+  font-family: var(--font-manrope), system-ui, sans-serif;
+  min-height: 100%;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+::selection {
+  background: rgba(156, 163, 175, 0.45);
+  color: #fff;
+}
+
+.site-bg {
+  position: relative;
+  background-color: var(--bg-deep);
+  isolation: isolate;
+}
+
+.site-bg::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background: url("/images/hero-bg.png") center top / cover no-repeat;
+  filter: saturate(0.15) brightness(0.45) contrast(1.1) grayscale(0.85);
+}
+
+.site-bg::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    linear-gradient(180deg, rgba(15, 17, 21, 0.4) 0%, rgba(15, 17, 21, 0.68) 38%, rgba(15, 17, 21, 0.94) 72%, #0f1115 100%),
+    radial-gradient(ellipse at 50% 16%, rgba(156, 163, 175, 0.18), transparent 52%),
+    radial-gradient(ellipse at 50% 22%, rgba(107, 114, 128, 0.12), transparent 48%);
+}
+
+@media (min-width: 768px) {
+  .site-bg::after {
+    background:
+      linear-gradient(180deg, rgba(15, 17, 21, 0.4) 0%, rgba(15, 17, 21, 0.68) 38%, rgba(15, 17, 21, 0.94) 72%, #0f1115 100%),
+      linear-gradient(90deg, rgba(15, 17, 21, 0.75) 0%, transparent 16%, transparent 84%, rgba(15, 17, 21, 0.75) 100%),
+      radial-gradient(ellipse at 50% 16%, rgba(156, 163, 175, 0.18), transparent 52%),
+      radial-gradient(ellipse at 50% 22%, rgba(107, 114, 128, 0.12), transparent 48%);
+  }
+}
+
+.glass-card {
+  background: var(--bg-card);
+  backdrop-filter: blur(14px);
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+}
+
+.featured-glow {
+  box-shadow: 0 0 0 1px rgba(196, 201, 212, 0.7), 0 0 28px var(--emerald-glow);
+  border-color: rgba(196, 201, 212, 0.9);
+}
+
+.progress-track {
+  height: 6px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #4b5563, #d1d5db);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #e5e7eb 0%, #9ca3af 45%, #4b5563 100%);
+  color: #111827;
+  font-weight: 700;
+  transition: transform 0.2s ease, filter 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.06);
+  box-shadow: 0 8px 24px rgba(107, 114, 128, 0.4);
+}
+
+.btn-ghost {
+  border: 1px solid var(--border);
+  color: var(--accent-soft);
+  background: transparent;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.btn-ghost:hover {
+  background: rgba(156, 163, 175, 0.12);
+  border-color: rgba(209, 213, 219, 0.55);
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fade-up 0.7s ease both;
+}
+
+.animate-fade-up-delay-1 {
+  animation: fade-up 0.7s ease 0.1s both;
+}
+
+.animate-fade-up-delay-2 {
+  animation: fade-up 0.7s ease 0.2s both;
+}
+
+.faq-details summary {
+  list-style: none;
+  cursor: pointer;
+}
+
+.faq-details summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-details[open] .faq-chevron {
+  transform: rotate(180deg);
+}

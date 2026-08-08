@@ -1,23 +1,23 @@
 @import "tailwindcss";
 
 :root {
-  --bg-deep: #0f1115;
-  --bg-mid: #181b21;
-  --bg-card: rgba(32, 36, 44, 0.88);
-  --bg-card-solid: #20242c;
-  --accent: #c4c9d4;
-  --accent-soft: #e4e7ec;
-  --accent-muted: #8b929e;
-  --silver: #d0d4dc;
-  --emerald: #a8b0bd;
-  --emerald-glow: rgba(196, 201, 212, 0.4);
-  --cherry: #5c6572;
-  --cherry-bright: #8b929e;
-  --text: #f3f4f6;
-  --text-muted: #9aa1ad;
-  --border: rgba(196, 201, 212, 0.28);
-  --cta: #6b7280;
-  --cta-text: #f9fafb;
+  --bg-deep: #071018;
+  --bg-mid: #0c1a28;
+  --bg-card: rgba(14, 36, 56, 0.88);
+  --bg-card-solid: #0e2438;
+  --accent: #7dd3fc;
+  --accent-soft: #bae6fd;
+  --accent-muted: #38bdf8;
+  --silver: #cfe8f5;
+  --emerald: #67e8f9;
+  --emerald-glow: rgba(125, 211, 252, 0.45);
+  --cherry: #0369a1;
+  --cherry-bright: #0ea5e9;
+  --text: #f0f9ff;
+  --text-muted: #94b8cc;
+  --border: rgba(125, 211, 252, 0.3);
+  --cta: #0ea5e9;
+  --cta-text: #f0f9ff;
 }
 
 @theme inline {
@@ -58,7 +58,7 @@ body {
 }
 
 ::selection {
-  background: rgba(156, 163, 175, 0.45);
+  background: rgba(14, 165, 233, 0.45);
   color: #fff;
 }
 
@@ -74,7 +74,7 @@ body {
   inset: 0;
   z-index: -2;
   background: url("/images/hero-bg.png") center top / cover no-repeat;
-  filter: saturate(0.15) brightness(0.45) contrast(1.1) grayscale(0.85);
+  filter: saturate(0.7) brightness(0.48) contrast(1.08) hue-rotate(180deg);
 }
 
 .site-bg::after {
@@ -84,18 +84,18 @@ body {
   z-index: -1;
   pointer-events: none;
   background:
-    linear-gradient(180deg, rgba(15, 17, 21, 0.4) 0%, rgba(15, 17, 21, 0.68) 38%, rgba(15, 17, 21, 0.94) 72%, #0f1115 100%),
-    radial-gradient(ellipse at 50% 16%, rgba(156, 163, 175, 0.18), transparent 52%),
-    radial-gradient(ellipse at 50% 22%, rgba(107, 114, 128, 0.12), transparent 48%);
+    linear-gradient(180deg, rgba(7, 16, 24, 0.35) 0%, rgba(7, 16, 24, 0.65) 38%, rgba(7, 16, 24, 0.94) 72%, #071018 100%),
+    radial-gradient(ellipse at 50% 16%, rgba(56, 189, 248, 0.22), transparent 52%),
+    radial-gradient(ellipse at 50% 22%, rgba(125, 211, 252, 0.14), transparent 48%);
 }
 
 @media (min-width: 768px) {
   .site-bg::after {
     background:
-      linear-gradient(180deg, rgba(15, 17, 21, 0.4) 0%, rgba(15, 17, 21, 0.68) 38%, rgba(15, 17, 21, 0.94) 72%, #0f1115 100%),
-      linear-gradient(90deg, rgba(15, 17, 21, 0.75) 0%, transparent 16%, transparent 84%, rgba(15, 17, 21, 0.75) 100%),
-      radial-gradient(ellipse at 50% 16%, rgba(156, 163, 175, 0.18), transparent 52%),
-      radial-gradient(ellipse at 50% 22%, rgba(107, 114, 128, 0.12), transparent 48%);
+      linear-gradient(180deg, rgba(7, 16, 24, 0.35) 0%, rgba(7, 16, 24, 0.65) 38%, rgba(7, 16, 24, 0.94) 72%, #071018 100%),
+      linear-gradient(90deg, rgba(7, 16, 24, 0.75) 0%, transparent 16%, transparent 84%, rgba(7, 16, 24, 0.75) 100%),
+      radial-gradient(ellipse at 50% 16%, rgba(56, 189, 248, 0.22), transparent 52%),
+      radial-gradient(ellipse at 50% 22%, rgba(125, 211, 252, 0.14), transparent 48%);
   }
 }
 
@@ -107,8 +107,8 @@ body {
 }
 
 .featured-glow {
-  box-shadow: 0 0 0 1px rgba(196, 201, 212, 0.7), 0 0 28px var(--emerald-glow);
-  border-color: rgba(196, 201, 212, 0.9);
+  box-shadow: 0 0 0 1px rgba(125, 211, 252, 0.75), 0 0 28px var(--emerald-glow);
+  border-color: rgba(186, 230, 253, 0.9);
 }
 
 .progress-track {
@@ -121,12 +121,12 @@ body {
 .progress-fill {
   height: 100%;
   border-radius: 999px;
-  background: linear-gradient(90deg, #4b5563, #d1d5db);
+  background: linear-gradient(90deg, #0369a1, #7dd3fc);
 }
 
 .btn-primary {
-  background: linear-gradient(135deg, #e5e7eb 0%, #9ca3af 45%, #4b5563 100%);
-  color: #111827;
+  background: linear-gradient(135deg, #bae6fd 0%, #38bdf8 40%, #0284c7 100%);
+  color: #082f49;
   font-weight: 700;
   transition: transform 0.2s ease, filter 0.2s ease, box-shadow 0.2s ease;
 }
@@ -134,7 +134,7 @@ body {
 .btn-primary:hover {
   transform: translateY(-1px);
   filter: brightness(1.06);
-  box-shadow: 0 8px 24px rgba(107, 114, 128, 0.4);
+  box-shadow: 0 8px 24px rgba(14, 165, 233, 0.45);
 }
 
 .btn-ghost {
@@ -145,8 +145,8 @@ body {
 }
 
 .btn-ghost:hover {
-  background: rgba(156, 163, 175, 0.12);
-  border-color: rgba(209, 213, 219, 0.55);
+  background: rgba(56, 189, 248, 0.12);
+  border-color: rgba(125, 211, 252, 0.55);
 }
 
 @keyframes fade-up {

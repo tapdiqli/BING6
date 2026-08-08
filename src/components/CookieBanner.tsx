@@ -28,7 +28,7 @@ export function CookieBanner() {
   if (!visible) return null;
 
   return (
-    <div className="fixed inset-x-0 bottom-0 z-50 border-t border-white/10 bg-[#151820]/95 px-4 py-4 backdrop-blur-md">
+    <div className="fixed inset-x-0 bottom-0 z-50 border-t border-white/10 bg-[#0a1622]/95 px-4 py-4 backdrop-blur-md">
       <div className="mx-auto flex max-w-6xl flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
         <p className="text-sm leading-relaxed text-silver">
           We use cookies to refine browsing, tailor content and understand traffic. Choosing &quot;Accept All&quot;

@@ -17,7 +17,7 @@ export function Navbar() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-40 w-full border-b border-white/10 bg-[#0f1115]/90 backdrop-blur-md">
+    <header className="sticky top-0 z-40 w-full border-b border-white/10 bg-[#071018]/90 backdrop-blur-md">
       <div className="mx-auto flex w-full max-w-6xl items-center justify-between px-3 py-2.5 sm:px-4 sm:py-3">
         <Link
           href="/"
@@ -60,7 +60,7 @@ export function Navbar() {
       </div>
 
       {open && (
-        <nav className="border-t border-white/10 bg-[#181b21] px-4 py-3 md:hidden">
+        <nav className="border-t border-white/10 bg-[#0c1a28] px-4 py-3 md:hidden">
           <ul className="flex flex-col gap-2">
             {links.map((link) => (
               <li key={link.href}>

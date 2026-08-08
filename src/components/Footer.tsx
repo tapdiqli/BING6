@@ -4,7 +4,7 @@ import { footerLogos } from "@/data/content";
 
 export function Footer() {
   return (
-    <footer className="relative z-10 border-t border-white/10 bg-[#0a0c10]">
+    <footer className="relative z-10 border-t border-white/10 bg-[#040b12]">
       <div className="mx-auto max-w-6xl px-4 py-10">
         <div className="mx-auto max-w-3xl rounded-xl border border-accent/25 bg-white/[0.03] px-5 py-4 text-center text-sm leading-relaxed text-muted">
           <p className="mb-1 font-semibold text-accent">18+ Advertiser Disclosure</p>
